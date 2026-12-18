@@ -1,14 +1,79 @@
 [
-{
+  {
+    "id": "__global__",
+    "rte": {
+      "toolbar": {
+        "sections": [
+          "blocks",
+          "format",
+          "sr_script",
+          "list",
+          "insert",
+          "alignment",
+          "direction",
+          "indentation",
+          "advanced",
+          "editor"
+        ],
+        "blocks": ["paragraph", "h1", "h2", "h3", "h4", "h5", "h6", "code_block", "blockquote"],
+        "format": ["bold", "italic", "underline", "strike", "code_inline", "text_color"],
+        "sr_script": ["superscript", "subscript"],
+        "list": ["bullet_list", "ordered_list"],
+        "insert": ["link", "unlink", "image", "table", "horizontal_rule", "special_characters"],
+        "alignment": ["left", "center", "right", "justify"],
+        "direction": ["rtl", "ltr"],
+        "indentation": ["indent", "outdent"],
+        "advanced": ["classes", "variables", "font_size"],
+        "editor": ["paste_text", "removeformat", "clean_unsupported_tags", "fullscreen", "find_and_replace"]
+      },
+      "actions": {
+        "indentation": { "scope": "all" },
+        "image": { "wrapInPicture": true },
+        "table": {
+          "showTableProperties": true,
+          "showRowProperties": true,
+          "showCellProperties": true
+        },
+        "special_characters": {
+          "appendCharacters": [
+            { "character": "™", "title": "Trademark" },
+            { "character": "→", "title": "Right arrow" }
+          ]
+        },
+        "classes": {
+          "showMarkers": true,
+          "options": [
+            { "value": "rte-highlight", "label": "Highlight" },
+            { "value": "rte-lead", "label": "Lead paragraph" },
+            { "value": "rte-note", "label": "Note" }
+          ]
+        },
+        "variables": {
+          "showMarkers": true,
+          "options": [
+            { "value": "{{company}}", "label": "Company name", "display": "inline" },
+            { "value": "{{year}}", "label": "Current year", "display": "inline" },
+            { "value": "{{disclaimer}}", "label": "Legal disclaimer", "display": "block" }
+          ]
+        },
+        "font_size": {
+          "options": [
+            { "value": "12px", "label": "Small" },
+            { "value": "16px", "label": "Normal" },
+            { "value": "1.5rem", "label": "Large" },
+            { "value": "200%", "label": "Huge" }
+          ]
+        }
+      },
+      "unsupportedHtml": true
+    }
+  },
+  {
     "id": "container",
-    "components": [
-        "text", "image", "title", "accordion", "container", "richtext"
-    ]
-    },
+    "components": ["text", "image", "title", "accordion", "container", "richtext"]
+  },
   {
     "id": "accordion",
-    "components": [
-      "accordion-item"
-    ]
+    "components": ["accordion-item"]
   }
 ]

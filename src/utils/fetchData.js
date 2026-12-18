@@ -2,7 +2,9 @@ import { getSearchParamsForHashRouting } from "./commons";
 
 export const fetchData = async (path) => {
     const url = `${getAuthorHost()}/${path.split(":/")[1]}.infinity.json`;
-    const data = await fetch(url, {headers: {"X-Aem-Affinity-Type": "api"}, credentials: "include"});
+    // Local dev: AEM's CORS policy doesn't allow this header for https://localhost:3000, so skip it there.
+    const headers = window.location.hostname === "localhost" ? {} : {"X-Aem-Affinity-Type": "api"};
+    const data = await fetch(url, {headers, credentials: "include"});
     const json = await data.json();
     return json;
 };
