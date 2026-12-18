@@ -1,0 +1,42 @@
+/*
+ * Classes offered by the RTE "Classes" picker (see the __global__ filter in
+ * public/static/filter-definition.json). Deliberately loud so it is obvious in
+ * the canvas when a class has been applied. Each works on a block (p, h1–h6)
+ * and on an inline <span> wrapping a selection.
+ */
+.rte-highlight {
+  background: #ffeb3b !important;
+  color: #000 !important;
+  outline: 3px dashed #e91e63;
+  outline-offset: 2px;
+}
+
+.rte-lead {
+  font-size: 1.6em !important;
+  font-weight: 800 !important;
+  color: #0d47a1 !important;
+  border-left: 8px solid #2196f3;
+  padding-left: 12px;
+}
+
+span.rte-lead {
+  border-left-width: 4px;
+  padding-left: 4px;
+}
+
+.rte-note {
+  background: #e8f5e9 !important;
+  color: #1b5e20 !important;
+  border: 3px solid #4caf50;
+  border-radius: 6px;
+  padding: 8px 12px;
+}
+
+.rte-note::before {
+  content: "NOTE: ";
+  font-weight: 800;
+}
+
+span.rte-note {
+  padding: 0 4px;
+}
